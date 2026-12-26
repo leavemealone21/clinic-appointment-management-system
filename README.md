@@ -31,3 +31,8 @@ The design applies SOLID principles by separating responsibilities and making se
 ## Privacy
 
 Do not publish `clinic.db` or `notifications.log`, as they may contain personal information. Use fictional records for demonstrations.
+
+## Project Team
+
+- [Sadaf Beigi](https://github.com/leavemealone21)
+- [Elham Farshi]
